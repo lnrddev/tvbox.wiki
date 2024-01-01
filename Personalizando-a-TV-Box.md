@@ -1,17 +1,17 @@
-# **Alertas**
+**Alertas**
 
 1. Estes protocolos foram testados em várias unidades sem nenhuma ocorrência negativa. Leia-os completamente antes de realizar qualquer procedimento para que não haja qualquer dúvida a respeito.
 2. Há o risco eventual de travamento e/ou perda da sua TV Box caso haja algum problema mais severo. Use por seu próprio risco. Não me responsabilizo por nenhum dano.
 
-# **Roteiros**
+**Roteiros**
 
-## **Configurando o teclado**
+**Configurando o teclado**
 
 1. Para configurar o teclado, digite o comando **sudo armbian-config** (pode ser necessário fornecer a sua senha de usuário comum). Escolha _Personal_, _Keyboard_. Em seguida, escolha as configurações mais adequadas ao equipamentos que será utilizado.
 
 ***
 
-## **Configurando o LightDM para iniciar automaticamente no usuário comum**
+**Configurando o LightDM para iniciar automaticamente no usuário comum**
 
 1. Vamos supor que o usuário comum definido na instalação seja **tvboxreceita**. A cada reinício da TV Box faz-se necessário fornecer o nome do usuário, **tvboxreceita**, e a sua senha. Contudo, com essa senha torna-se possível realizar alterações no sistema de acordo com as configurações atuais. Qual a solução? Optamos por iniciar automaticamente no usuário padrão sem a necessidade de acesso à senha para os discentes das escolas atendidas.
 2. No prompt do Terminal, execute **sudo nano /etc/lightdm/lightdm.conf** (pode ser necessário fornecer a sua senha de usuário comum).
@@ -24,7 +24,7 @@ autologin-user-timeout=0
 
 ***
 
-## **Desativando a interface Wi-Fi**
+**Desativando a interface Wi-Fi**
 
 1. Em função de restrições impostas pela ANATEL, faz-se necessária a desativação da interface Wi-Fi antes da disponibilização para as escolas públicas.
 2. No prompt do Terminal, execute **cd /etc/NetworkManager/conf.d/**. Em seguida, execute **sudo nano 99-unmanaged-devices.conf** (pode ser necessário fornecer a sua senha de usuário comum).
